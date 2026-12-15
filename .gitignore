@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.log
+state_snapshot.json
+blocked_rooms.json
